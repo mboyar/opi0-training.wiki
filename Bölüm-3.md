@@ -21,7 +21,6 @@ $> sudo apt-get install zlib1g:i386 && sudo apt-get install zlib1g-dev:i386
 	- Debugger: *Yukarıda kaydettiğiniz Timesys gdb*
 	- Qt Version: *Yukarıda kaydettiğiniz qmake.real ile oluşan Qt profili*
 
----
 #### Qt Console app
 - Projemizi oluşturmak için File->NewFileorProject->Application->Qt Console Application seçelim Kit Selection içinden yalnızca son oluşturduğumuzu seçelim. Dilerseniz versiyon kontrol seçeneğini de ekleyebilirsiniz.
 - Eğer `/dev` klasörü altında `ttyS1` ve `ttyS2` UART aygıt dosyalarını göremiyorsanız Allwinner FEX yapısı hakkında bilgi sahibi olmanız gerekir. `/boot/script.bin` dosyasını “bin2fex” komutu ile text olarak kaydedin ve aşağıdaki Sunxi sayfasında anlatıldığı şekilde UART etiketlerinde arayüzü etkin hale getirin ve “fex2bin” komutu ile yeni script.bin dosyası oluşturun ve /boot altına kopyalayın yada sembolik linkleyin.
