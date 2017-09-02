@@ -1,7 +1,7 @@
 #### Temel Bağlantı Şekilleri
 
 - TTL-USB bağlantımız (putty, minicom ...)
-	- TTL-USB çeviriciyi https://linux-sunxi.org/Orange_Pi_Zero#Locating_the_UART linkindeki şekilde bağlayın ve USB tarafını host PC.ye takın. Host PC’de COMx indisini aygıt yöneticisinden öğrenin. Linux host kullanıyorsanız komut satırından “dmesg | grep ttyUSB” ile görebilirsiniz.
+	- TTL-USB çeviriciyi https://linux-sunxi.org/Orange_Pi_Zero#Locating_the_UART linkindeki şekilde bağlayın ve USB tarafını host PC.ye takın. Host PC’de COMx indisini aygıt yöneticisinden öğrenin. Linux host kullanıyorsanız komut satırından `dmesg | grep ttyUSB` ile görebilirsiniz.
 	- Windows host için putty (putty.org) uygulamasını indirin. Uygulamayı açıp Serial butonu seçin ve Speed kısmına 115200 değerini, Serial line boşluğuna ise COMx değerini girin ve Open butonuna tıklayın. Linux host’da da putty kullanılabilir ancak minicom uygulaması tavsiye edilir.
 
 - İlk login ve kullanıcı oluşturma
@@ -11,8 +11,8 @@
 
 - Statik IP ile birebir ethernet bağlantısı ve SSH login
 	- Opi ethernet girişine taktığınız kablonun diğer ucunu Host PC’ye takın.
-	- Opi komut satırında “sudo ifconfig eth0 192.168.1.2 up” komutunu girin. 
-	- Host PC ethernet IP.sini statik 192.168.1.3 olarak staticleyin.
+	- Opi komut satırında `sudo ifconfig eth0 192.168.1.2 up` komutunu girin. 
+	- Host PC ethernet IP.sini statik 192.168.1.3 olarak sabitleyin.
 	- IP değerleri isteğe bağlıdır ancak Host ile Target aynı blokda olmalıdır.
 	- SSH bağlantı için Host cihazda yeni bir putty ekranı açın ve SSH seçeneğini seçin Target IP değerini girin ve Open butonuna tıklayın. Linux host’da ise bir terminal açın ve “ssh <kullanıcı-adı>@<ip>” komutu ile login olun.
 
