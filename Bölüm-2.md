@@ -74,5 +74,5 @@
 		- İyi eğlenceler
 
 - Armbianmonitor ile Cihaz durumunu izleme
-	- RPi-monitor kurulumu: `sudo armbianmonitor` ile listeyi okuyun ve ardından kurulum için “sudo armbianmonitor -r” ile kuruluma başlayın. Cihaz yaklaşık 5 dk sonra http://<local IP>:8888 adresinden aynı lokal ağdaki bir bilgisayardan browser kullanarak erişebileceğiniz diagnostik bilgilerin görselleştirildiği bir web sayfa sunuyor olacak. 
+	- RPi-monitor kurulumu: `sudo armbianmonitor` ile listeyi okuyun ve ardından kurulum için `sudo armbianmonitor -r` ile kuruluma başlayın. Cihaz yaklaşık 5 dk sonra `http://<local IP>:8888` adresinden aynı lokal ağdaki bir bilgisayardan browser kullanarak erişebileceğiniz diagnostik bilgilerin görselleştirildiği bir web sayfa sunuyor olacak. 
 	- `sudo armbianmonitor -u` komutu ile armhwinfo.log dosyasını özel bir web sayfasına http://sprunge.us/MhiN gibi unique bir link ile upload eder. Böylece cihazda karşılaşacağınız durumları başkaları ile rahatlıkla paylaşabilirsiniz.
