@@ -14,10 +14,10 @@
 	- Opi komut satırında `sudo ifconfig eth0 192.168.1.2 up` komutunu girin. 
 	- Host PC ethernet IP.sini statik 192.168.1.3 olarak sabitleyin.
 	- IP değerleri isteğe bağlıdır ancak Host ile Target aynı blokda olmalıdır.
-	- SSH bağlantı için Host cihazda yeni bir putty ekranı açın ve SSH seçeneğini seçin Target IP değerini girin ve Open butonuna tıklayın. Linux host’da ise bir terminal açın ve “ssh <kullanıcı-adı>@<ip>” komutu ile login olun.
+	- SSH bağlantı için Host cihazda yeni bir putty ekranı açın ve SSH seçeneğini seçin Target IP değerini girin ve Open butonuna tıklayın. Linux host’da ise bir terminal açın ve `ssh <kullanıcı-adı>@<ip>` komutu ile login olun.
 
 - Nmtui & route komutları ile wifi/ethernet bağlantısı 
-	- Target Orange Pi’ye SSH ile bağlı olduğunuz  terminal ekranında “sudo nmtui” komutunu çalıştırın
+	- Target Orange Pi’ye SSH ile bağlı olduğunuz  terminal ekranında `sudo nmtui` komutunu çalıştırın
 	- Edit a connection -> (tab ile) Add -> Wi-Fi seçin
 	- Gelen ekranda
 		- Device: wlan0
@@ -25,10 +25,10 @@
 		- Security’yi tıklayıp şifreleme durumunu girin
 		- Password girin
 		- Ardından tab tuşları ile OK’e gelerek tıklayın
-	- Bağlantınızı “sudo ping -I wlan0 www.google.com” ile kontrol edin
+	- Bağlantınızı `sudo ping -I wlan0 www.google.com` ile kontrol edin
 	- İleri bir konu olarak “sudo route” komutunu inceleyin
 	- Kalıcı static ethernet ayarları için de nmtui uygulamasını deneyebilirsiniz.
-	- Örneğin “sudo more /etc/NetworkManager/system-connections/Wi-Fi\ connection\ 1” ile kalıcı ayarlarınızı görebilirsiniz. Unutmayın, Linux’da herşey dosyadır…
+	- Örneğin `sudo more /etc/NetworkManager/system-connections/Wi-Fi\ connection\ 1` ile kalıcı ayarlarınızı görebilirsiniz. Unutmayın, Linux’da herşey dosyadır…
 
 #### GPIO Erişimleri
 - https://linux-sunxi.org/Orange_Pi_Zero#Expansion_Port Sayfasındaki pin tablosunu inceleyin.
