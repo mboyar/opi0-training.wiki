@@ -36,6 +36,8 @@
 
 #### GPIO Erişimleri
 - https://linux-sunxi.org/Orange_Pi_Zero#Expansion_Port Sayfasındaki pin tablosunu inceleyin.
+![](https://image.ibb.co/d8ZxRv/Selection_036.jpg)
+
 - Eğitim sırasında RGB ledlerimizi tablodaki işlemci numaralandırmasına göre GPIO6, GPIO11, GPIO12 çıkışlarına bağladık. DHT11 sensörü ise GPIO1 nolu girişe taktık.
 - WiringPi kurulumu
 	- https://github.com/zhaolei/WiringOP browserda girin ve açıklamayı okuyun ardından komut satırında sırasıyla:
