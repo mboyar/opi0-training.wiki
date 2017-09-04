@@ -1,4 +1,6 @@
-Giriş
+# ![](https://image.ibb.co/gsYJYa/orange_pi_logo_400x4003.png)
+![](https://image.ibb.co/nNz3zF/OPi_Zero_Small.jpg)
+
 Orange Pi nedir? Bir micro bilgisayar. HDMI ve USB arayüzlerine taklılı klavye, fare, monitör üçlüsü ile mütavazi ama bir o kadar maharetli bir masaüstü. Aynı zamanda do-it-yourself DIY kendin-yap maker projeleri için bir İsviçre çakısı…
 
 Herşey apaçık bizi bekliyor:
@@ -14,7 +16,6 @@ Kavramlar:
 **Target:** Orange Pi gibi uygulama geliştirdiğiniz hedef cihazı anlatır.  
 
 Armbian Linux imajlarımızı yakalım  
-İmaj SDkarta yakmak  
 Windows host ile yapmak için aşağıdaki uygulamaları kullanabilirsiniz  
 * Win32DiskImager (http://opi.web.tr/down/araclar/Win32DiskImager-0.9.5-install.zip)  
 * Etcher.io  
