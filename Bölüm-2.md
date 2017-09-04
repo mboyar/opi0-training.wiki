@@ -3,11 +3,13 @@
 - TTL-USB bağlantımız (putty, minicom ...)
 	- TTL-USB çeviriciyi https://linux-sunxi.org/Orange_Pi_Zero#Locating_the_UART linkindeki şekilde bağlayın ve USB tarafını host PC.ye takın. Host PC’de COMx indisini aygıt yöneticisinden öğrenin. Linux host kullanıyorsanız komut satırından `dmesg | grep ttyUSB` ile görebilirsiniz.
 	- Windows host için putty (putty.org) uygulamasını indirin. Uygulamayı açıp Serial butonu seçin ve Speed kısmına 115200 değerini, Serial line boşluğuna ise COMx değerini girin ve Open butonuna tıklayın. Linux host’da da putty kullanılabilir ancak minicom uygulaması tavsiye edilir.
+![](https://image.ibb.co/jDqGZF/Selection_019.png)
 
 - İlk login ve kullanıcı oluşturma
 	- Kull: root, Şifre:1234 ile login olun
 	- İlk olarak 1234 şifresini tekrar girip root şifresini değitirmeniz istenecek
 	- Ardında sudo kullanıcı tanımlaması başlar ve sistem sizden yeni kullanıcı ile login olmanızı tavsiye eder. Bunun için “exit” komutu ile logout olun ve yeni kull/pass ile açtığınız kullanıcıya login olun.
+![](https://image.ibb.co/ebbUoa/2017_01_19_create_new_account_serial.png)
 
 - Statik IP ile birebir ethernet bağlantısı ve SSH login
 	- Opi ethernet girişine taktığınız kablonun diğer ucunu Host PC’ye takın.
@@ -15,6 +17,7 @@
 	- Host PC ethernet IP.sini statik 192.168.1.3 olarak sabitleyin.
 	- IP değerleri isteğe bağlıdır ancak Host ile Target aynı blokda olmalıdır.
 	- SSH bağlantı için Host cihazda yeni bir putty ekranı açın ve SSH seçeneğini seçin Target IP değerini girin ve Open butonuna tıklayın. Linux host’da ise bir terminal açın ve `ssh <kullanıcı-adı>@<ip>` komutu ile login olun.
+![]()
 
 - Nmtui & route komutları ile wifi/ethernet bağlantısı 
 	- Target Orange Pi’ye SSH ile bağlı olduğunuz  terminal ekranında `sudo nmtui` komutunu çalıştırın
@@ -29,6 +32,7 @@
 	- İleri bir konu olarak “sudo route” komutunu inceleyin
 	- Kalıcı static ethernet ayarları için de nmtui uygulamasını deneyebilirsiniz.
 	- Örneğin `sudo more /etc/NetworkManager/system-connections/Wi-Fi\ connection\ 1` ile kalıcı ayarlarınızı görebilirsiniz. Unutmayın, Linux’da herşey dosyadır…
+![](https://image.ibb.co/b6TZ4F/nmtui_2017_09_02_23_17_59.png)
 
 #### GPIO Erişimleri
 - https://linux-sunxi.org/Orange_Pi_Zero#Expansion_Port Sayfasındaki pin tablosunu inceleyin.
