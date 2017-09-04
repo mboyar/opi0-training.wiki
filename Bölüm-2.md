@@ -58,7 +58,7 @@
 
 #### IoT Lab
 - Dweet.io servisi:
-	- Target termianlinde “ git clone https://github.com/mboyar/opi0-training.git” ile kod repomuzu cihaza indirin
+	- Target termianlinde `git clone https://github.com/mboyar/opi0-training.git` ile kod repomuzu cihaza indirin
 	- `cd opi0-training/dht-dweet` ile klasöre girin
 	- `nano dht.sh` ile scripti aşağıdaki şablonda güncelleyin ve Ctrl-X Yes ile çıkın:
 		- BASE_DIR="/home/<KULLANICI ADINIZ>/opi0-training/dht-dweet"
