@@ -71,6 +71,9 @@
 		- `gcc dht.c -o dht -lwiringPi` ile derleyin
 		- `sudo ./dht.sh` ile servis uygulamasını yeniden çalıştırın
 
+![](https://image.ibb.co/f7n1mv/5_Zo_Im6o_E_400x400.png)
+
+
 - Freeboard.io ayarları
 	- Hesaplarımızı açalım
 	- My Freeboards kısmında bir etiket adı girin ve Create New butonuna tıklayın
@@ -78,6 +81,9 @@
 		- Datasources->Add ile Dweet.io kaynağını seçin ve Thing Name için <KULLANICI ADINIZ>-opi0-dht değerini girin
 		- Add Pane ile + butonuna tıklayarak örneğin Gauge widget seçin ve datasource seçiminizi yapın
 		- İyi eğlenceler
+
+![](https://image.ibb.co/eLxHRv/5933884_v_4_s_400.png)
+
 
 - Armbianmonitor ile Cihaz durumunu izleme
 	- RPi-monitor kurulumu: `sudo armbianmonitor` ile listeyi okuyun ve ardından kurulum için `sudo armbianmonitor -r` ile kuruluma başlayın. Cihaz yaklaşık 5 dk sonra `http://<local IP>:8888` adresinden aynı lokal ağdaki bir bilgisayardan browser kullanarak erişebileceğiniz diagnostik bilgilerin görselleştirildiği bir web sayfa sunuyor olacak. 
